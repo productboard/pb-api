@@ -79,7 +79,3 @@ npx @openapitools/openapi-generator-cli generate \
 - Documentation: [developer.productboard.com](https://developer.productboard.com/v2)
 
 This repository is updated automatically and only hosts the published specs. To report a problem with a spec or the API, contact support.
-
-## Legacy API v1
-
-This repository covers API v2 only. The API v1 reference is on [developer.productboard.com](https://developer.productboard.com).
